@@ -217,13 +217,13 @@ html[data-theme="light"] #themeToggleMobile .i-moon{display:block;}
 /* TOP (default desktop) */
 html[data-nav="top"] .site-nav{
   position:sticky; top:0; width:100%; height:auto;
-  display:grid; grid-template-columns:auto 1fr auto; align-items:center;
+  display:grid; grid-template-columns:auto minmax(0,1fr) auto; align-items:center;
   gap:1.25rem; padding:.75rem 2rem;
   border-width:0 0 1px 0;
 }
 html[data-nav="top"] .nav-head{grid-column:1; border:0; padding:0;}
 html[data-nav="top"] .nav-links{
-  grid-column:2; flex-direction:row; justify-content:center; flex-wrap:nowrap;
+  grid-column:2; min-width:0; flex-direction:row; justify-content:flex-start; flex-wrap:nowrap;
   overflow-x:auto; scroll-snap-type:x mandatory;
   -webkit-overflow-scrolling:touch;
   scrollbar-width:thin;
