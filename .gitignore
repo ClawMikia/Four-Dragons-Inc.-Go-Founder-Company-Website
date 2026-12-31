@@ -1,4 +1,11 @@
-# Operating System
+# ------------------------------------------------------------------
+# Four Dragons Inc. Go - static site
+#
+# This project has no build step and no package manager. Source files
+# (index.html, style.css, script.js and assets/) are always tracked.
+# ------------------------------------------------------------------
+
+# ---- Operating system files ----
 .DS_Store
 .DS_Store?
 ._*
@@ -10,8 +17,10 @@ Desktop.ini
 desktop.ini
 $RECYCLE.BIN/
 
-# Editor / IDE
-.vscode/
+# ---- Editor / IDE ----
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
 .idea/
 *.swp
 *.swo
@@ -21,46 +30,49 @@ $RECYCLE.BIN/
 .history/
 *.code-workspace
 
-# Environment / secrets
+# ---- Environment / secrets ----
 .env
-.env.local
-.env.*.local
+.env.*
+!.env.example
+!.env.sample
+!.env.template
 *.pem
+*.key
+*.p12
+*.pfx
 
-# Dependencies (if a package manager is introduced later)
+# ---- Dependencies (only relevant if a package manager is added later) ----
 node_modules/
 bower_components/
-pnpm/store/
-yarn/cache/
-yarn/unplugged/
-package-lock.json
-yarn.lock
-pnpm-lock.yaml
+jspm_packages/
+.pnp/
+.yarn/cache
+.yarn/unplugged
+.yarn/install-state.gz
 
-# Build output / caches
+# ---- Build output / caches / coverage ----
 dist/
 build/
 out/
-.scully/
-.astro/
+site/
+.cache/
 .parcel-cache/
 .vite/
 .esbuild/
 .turbo/
-.cache/
-.coverage/
-.nyc_output/
-coverage/
 .next/
 .nuxt/
-.vuepress/
 .svelte-kit/
-site/
+.astro/
+.scully/
+coverage/
+.nyc_output/
+htmlcov/
+*.tsbuildinfo
 
-# Misc
+# ---- Logs / temp / backups ----
 *.log
 npm-debug.log*
-npm-error.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
@@ -70,9 +82,15 @@ lerna-debug.log*
 *.temp
 *.bak
 *.orig
+*.rej
+*.part
+*.download
 *.pid
 *.seed
-*.tsbuildinfo
-*.gz
+*.stackdump
+
+# ---- Local databases / dumps ----
 *.sqlite
 *.sqlite3
+*.db
+*.dump
