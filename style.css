@@ -380,10 +380,10 @@ html[data-nav="right"] .nav-links a{flex-direction:row-reverse; text-align:right
 .section{
   padding:6.5rem 1.5rem; max-width:1080px; margin:0 auto;
 }
-.section.alt{
+.section:nth-of-type(even){
   max-width:none; background:var(--bg-alt); border-top:1px solid var(--border); border-bottom:1px solid var(--border);
 }
-.section.alt > *{max-width:1080px; margin-left:auto; margin-right:auto;}
+.section:nth-of-type(even) > *{max-width:1080px; margin-left:auto; margin-right:auto;}
 
 .vol{
   font-family:var(--font-display); font-size:.72rem; letter-spacing:.2em; text-transform:uppercase;
@@ -411,6 +411,7 @@ html[data-nav="right"] .nav-links a{flex-direction:row-reverse; text-align:right
   background:linear-gradient(120deg, var(--dragon-blue-soft), var(--dragon-red-soft));
   border:1px solid var(--border); border-radius:var(--radius-l); padding:2rem;
 }
+.mindset + .mindset{margin-top:1.25rem;}
 .mindset-quote{font-family:var(--font-display); font-size:1.3rem; margin:0 0 .6rem;}
 .mindset p:last-child{color:var(--text-muted); margin:0;}
 
@@ -775,3 +776,10 @@ html[data-nav="right"] .nav-links a{flex-direction:row-reverse; text-align:right
   .hero{padding:5rem 1.25rem 3.5rem;}
   .hero-emblem{width:112px; height:112px;}
 }
+
+/* ---------- welcoming hire ---------- */
+.hire-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:1.25rem;}
+.hire-block{margin-top:1.25rem;}
+.hire-list{list-style:disc; padding-left:1.2rem; margin:1rem 0; color:var(--text-muted);}
+.hire-list li{margin-bottom:.5rem;}
+@media (max-width:860px){ .hire-grid{grid-template-columns:1fr;} }
