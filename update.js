@@ -1,10 +1,6 @@
-/* Pre-launch content: offers, roadmap, contact and updated wording (EN / JA).
+/* Pre-launch content: offers, roadmap and updated wording (EN / JA).
    Load this after script.js. */
 (() => {
-  /* ===== EDIT ME: add your real contact details here ===== */
-  const CONTACT_EMAIL = 'christopherleecajes@gmail.com';
-  const SOCIAL_LINKS = [];    // e.g. [{ name: 'YouTube', url: 'https://...' }]
-
   /* ===== EDIT ME: add, remove or reorder offers ===== */
   const OFFERS = [
     {
@@ -34,12 +30,10 @@
       notice: 'Internal draft: a guide for our group only. Four Dragons is a planned company, not yet operating.',
       heroEyebrow: 'Planned headquarters: Tokyo, Japan · Decentralized worldwide',
       heroSub: '<strong>Watch a little, play a lot, together.</strong> Entertainment for everyone, at every age, with extra limits to protect young ones.',
-      heroPrimary: 'Work With Us',
       heroSecondary: 'What We Offer',
       navCreations: 'What We Offer',
       navStandards: 'Our Promise',
       navRoadmap: 'Roadmap',
-      navContact: 'Work With Us',
       creationsVol: 'Our Plan',
       creationsTitle: 'What we plan to offer',
       creationsLead: 'Each TV episode will end with a real game to try with friends.',
@@ -55,33 +49,19 @@
       road3: '<strong>First game day:</strong> try one outdoor event with a school or community group.',
       road4: '<strong>First sample show:</strong> make a short episode and gather feedback.',
       road5: '<strong>Launch:</strong> register the company and grow what families enjoy.',
-      contactVol: 'Partners',
-      contactTitle: 'Work with us',
-      contactLead: 'Are you a parent, teacher, school, broadcaster, sponsor or investor? We would like to hear from you.',
-      contactButton: 'Email Us',
-      contactSoon: 'Contact details coming soon.',
-      privacy: 'For adults (18+) only. We will use your email only to reply to you.',
       footerText: 'Four Dragons Inc. Go (演劇) — Planned in Tokyo, Japan &amp; Decentralized Worldwide',
-      familyLead: 'This is our planned structure, and most roles are still open. We are all 仲間 (nakama): comrades, friends, family.',
+      familyLead: 'This is our planned family structure. We are all 仲間 (nakama): comrades, friends, family.',
       aikidoLead: 'Warmth. Kindness. Compassion. A planned, optional weekend program, open to families, children and guests.',
-      navHire: 'Future Hiring',
-      hireVol: 'Future Hiring',
-      hireTitle: 'How we plan to hire',
-      hireLead: 'We are not hiring yet. This is how we intend to welcome people once the company launches.',
-      hireStep1Title: 'Send a resume',
-      hireStep1Text: 'A resume will be required. If you cannot make one, we will help. Please do not send one yet.',
       hajime5Text: 'Book clubs, photography groups, or friendly sports and board game tournaments.'
     },
     ja: {
       notice: '社内用の草案：グループ内の指針です。Four Dragons は構想段階の会社で、まだ事業を開始していません。',
       heroEyebrow: '本社予定地：東京 · 世界に分散',
       heroSub: '<strong>少し観て、たくさん遊ぶ、みんなで。</strong>あらゆる年齢の皆さまにエンターテインメントを。お子さまや十代には、守るための制限を設けます。',
-      heroPrimary: 'ご協力のお願い',
       heroSecondary: '提供予定',
       navCreations: '提供予定',
       navStandards: '私たちの約束',
       navRoadmap: 'ロードマップ',
-      navContact: '協力する',
       creationsVol: '私たちの計画',
       creationsTitle: '提供を予定しているもの',
       creationsLead: '各テレビ番組の最後に、友だちと試せる遊びを紹介します。',
@@ -97,21 +77,9 @@
       road3: '<strong>最初の遊びの日：</strong>学校や地域団体と外遊びイベントを一度開く。',
       road4: '<strong>最初の見本番組：</strong>短いエピソードを作り、感想を集める。',
       road5: '<strong>開業：</strong>会社を登記し、家族に喜ばれるものを育てる。',
-      contactVol: 'パートナー募集',
-      contactTitle: '一緒に取り組みませんか',
-      contactLead: '保護者、先生、学校、放送局、スポンサー、投資家の皆さま、ぜひお声をお聞かせください。',
-      contactButton: 'メールを送る',
-      contactSoon: '連絡先は近日公開します。',
-      privacy: '18歳以上の大人の方のみご連絡ください。メールアドレスは返信のためだけに使用します。',
       footerText: 'Four Dragons Inc. Go (演劇) — 東京（予定）＆世界に分散',
-      familyLead: 'これは予定している組織図で、多くの役割はまだ募集前です。私たちはみな仲間（nakama）— 友であり、家族です。',
+      familyLead: 'これは私たちが計画している家族の組織です。私たちはみな仲間（nakama）— 戦友、友人、家族です。',
       aikidoLead: '温かさ、優しさ、思いやり。ご家族、お子さま、ゲストが参加できる、任意の週末プログラムを計画しています。',
-      navHire: '今後の採用',
-      hireVol: '今後の採用',
-      hireTitle: '予定している採用の方法',
-      hireLead: '現在、採用は行っていません。開業後に皆さまを迎えるための方針です。',
-      hireStep1Title: '履歴書を送る',
-      hireStep1Text: '履歴書が必要になる予定です。作れない場合はお手伝いします。まだ送らないでください。',
       hajime5Text: '読書会、写真グループ、スポーツやボードゲームの親睦大会。'
     }
   };
@@ -142,24 +110,6 @@
       }));
     }
 
-    const actions = document.getElementById('contactActions');
-    if (actions) {
-      actions.replaceChildren();
-      if (CONTACT_EMAIL) {
-        const button = el('a', 'btn btn-primary', T[lang].contactButton);
-        button.href = `mailto:${CONTACT_EMAIL}`;
-        actions.append(button);
-      } else {
-        actions.append(el('p', 'contact-soon', T[lang].contactSoon));
-      }
-      SOCIAL_LINKS.forEach(link => {
-        const a = el('a', 'btn btn-ghost', link.name);
-        a.href = link.url;
-        a.target = '_blank';
-        a.rel = 'noopener';
-        actions.append(a);
-      });
-    }
   }
 
   render();
