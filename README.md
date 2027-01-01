@@ -4,6 +4,14 @@
 
 A single-page, fully responsive static site. There is no build step, no framework, and no `npm install`: open `index.html` in any modern browser and it runs.
 
+## Pre-launch update
+
+The company is planned, not yet operating. `update.js` and `update.css` add the offer cards, roadmap and "Work With Us" section, and override older wording from `script.js` (EN and Japanese). Where the notes below differ, this section is current.
+
+- Set `CONTACT_EMAIL` and `SOCIAL_LINKS` at the top of `update.js`. Until then the page shows "Contact details coming soon".
+- Edit the `OFFERS` list in `update.js` to add, remove or reorder offers.
+- After publishing, set `og:image` in `index.html` to the full https:// address of the image.
+
 ## Highlights
 
 - **12 content sections**, from the hero and product categories through the constitution, culture, Atatakasa Aikido, creative philosophy, and the family organization tree.

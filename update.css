@@ -1,0 +1,21 @@
+/* Styles for the pre-launch additions. Load after style.css. */
+.notice{
+  display:inline-block; margin:0 0 1.25rem; padding:.5rem 1rem;
+  border:1px solid var(--dragon-red); border-radius:999px;
+  background:var(--dragon-red-soft); color:var(--text); font-size:.86rem;
+}
+.offer-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:1.25rem; margin-bottom:2rem;}
+.offer-card{
+  background:var(--surface); border:1px solid var(--border);
+  border-top:3px solid var(--dragon-blue); border-radius:var(--radius-m); padding:1.5rem;
+}
+.offer-card h3{font-size:1.1rem; color:var(--dragon-red);}
+.offer-card p{margin:0 0 .6rem; color:var(--text-muted); font-size:.95rem;}
+.offer-card .offer-summary{color:var(--text); font-weight:700;}
+.offer-card .offer-for{margin:0; font-size:.82rem; border-top:1px dashed var(--border); padding-top:.6rem;}
+.roadmap{list-style:decimal; padding-left:1.4rem;}
+.roadmap li{margin-bottom:.75rem; color:var(--text-muted);}
+.roadmap strong{color:var(--text);}
+.contact-actions{display:flex; flex-wrap:wrap; gap:1rem; align-items:center; margin-bottom:1rem;}
+.contact-soon{margin:0; font-weight:700;}
+.privacy{font-size:.85rem; color:var(--text-muted);}

@@ -3,15 +3,24 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Four Dragons Inc. Go (演劇) — Dragon-Gaming Entertainment</title>
-<meta name="description" content="Four Dragons Inc. Go — a dragon-gaming entertainment empire building games, anime, film, music and books on a foundation of Atatakasa (温かさ), warmth, and creator-first culture.">
-<link rel="icon" type="image/png" sizes="32x32" href="assets/company_logo.png">
-<link rel="icon" type="image/png" sizes="192x192" href="assets/company_logo.png">
-<link rel="apple-touch-icon" href="assets/company_logo.png">
+<title>Four Dragons Inc. Go (演劇) — Watch a little, play a lot, together</title>
+<meta name="description" content="A planned family entertainment company: warm, safe TV shows and real outdoor games for all ages, with limits that protect young ones.">
+<!-- Internal draft: remove this line when the site goes public -->
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Four Dragons Inc. Go — Watch a little, play a lot, together">
+<meta property="og:description" content="A planned family entertainment company: warm, safe TV shows and real outdoor games.">
+<!-- After publishing, change this to the full https:// address of the image -->
+<meta property="og:image" content="assets/favicon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="update.css">
 </head>
 <body>
 
@@ -24,7 +33,7 @@
     <span class="burger"><span></span><span></span><span></span></span>
   </button>
   <a href="#hero" class="mobile-brand">
-    <img src="assets/app_icon.png" alt="" class="mobile-brand-icon">
+    <img src="assets/favicon-512.png" alt="" class="mobile-brand-icon">
     <span>FOUR DRAGONS</span>
   </a>
   <button class="icon-btn" id="themeToggleMobile" aria-label="Toggle light and dark theme">
@@ -39,7 +48,7 @@
 <nav class="site-nav" id="siteNav" aria-label="Primary">
   <div class="nav-head">
     <a href="#hero" class="brand">
-      <img src="assets/app_icon.png" alt="Four Dragons Inc. Go emblem" class="brand-icon">
+      <img src="assets/favicon-512.png" alt="Four Dragons Inc. Go emblem" class="brand-icon">
       <span class="brand-text">
         <strong>FOUR&nbsp;DRAGONS</strong>
         <em>演劇</em>
@@ -50,17 +59,19 @@
 
   <ul class="nav-links">
     <li><a href="#hero" data-label="00"><span class="n">00</span><span data-i18n-key="navHome"></span></a></li>
-    <li><a href="#founder" data-label="01"><span class="n">01</span><span data-i18n-key="navFounder"></span></a></li>
-    <li><a href="#values" data-label="02"><span class="n">02</span><span data-i18n-key="navValues"></span></a></li>
-    <li><a href="#constitution" data-label="03"><span class="n">03</span><span data-i18n-key="navConstitution"></span></a></li>
-    <li><a href="#family" data-label="04"><span class="n">04</span><span data-i18n-key="navFamily"></span></a></li>
-    <li><a href="#culture" data-label="05"><span class="n">05</span><span data-i18n-key="navCulture"></span></a></li>
-    <li><a href="#hiring" data-label="06"><span class="n">06</span><span data-i18n-key="navHire"></span></a></li>
-    <li><a href="#creations" data-label="07"><span class="n">07</span><span data-i18n-key="navCreations"></span></a></li>
-    <li><a href="#standards" data-label="08"><span class="n">08</span><span data-i18n-key="navStandards"></span></a></li>
-     <li><a href="#philosophy" data-label="09"><span class="n">09</span><span data-i18n-key="navPhilosophy"></span></a></li>
-    <li><a href="#hajime" data-label="10"><span class="n">10</span><span data-i18n-key="navHajime"></span></a></li>
-     <li><a href="#aikido" data-label="11"><span class="n">11</span><span data-i18n-key="navAikido"></span></a></li>
+    <li><a href="#creations"><span class="n">01</span><span data-i18n-key="navCreations"></span></a></li>
+    <li><a href="#standards"><span class="n">02</span><span data-i18n-key="navStandards"></span></a></li>
+    <li><a href="#founder"><span class="n">03</span><span data-i18n-key="navFounder"></span></a></li>
+    <li><a href="#values"><span class="n">04</span><span data-i18n-key="navValues"></span></a></li>
+    <li><a href="#constitution"><span class="n">05</span><span data-i18n-key="navConstitution"></span></a></li>
+    <li><a href="#culture"><span class="n">06</span><span data-i18n-key="navCulture"></span></a></li>
+    <li><a href="#hiring"><span class="n">07</span><span data-i18n-key="navHire"></span></a></li>
+    <li><a href="#hajime"><span class="n">08</span><span data-i18n-key="navHajime"></span></a></li>
+    <li><a href="#aikido"><span class="n">09</span><span data-i18n-key="navAikido"></span></a></li>
+    <li><a href="#philosophy"><span class="n">10</span><span data-i18n-key="navPhilosophy"></span></a></li>
+    <li><a href="#family"><span class="n">11</span><span data-i18n-key="navFamily"></span></a></li>
+    <li><a href="#roadmap"><span class="n">12</span><span data-i18n-key="navRoadmap"></span></a></li>
+    <li><a href="#contact"><span class="n">13</span><span data-i18n-key="navContact"></span></a></li>
   </ul>
 
   <div class="nav-foot">
@@ -100,14 +111,15 @@
   <section class="hero" id="hero">
     <div class="hero-glow" aria-hidden="true"></div>
     <div class="hero-inner">
-      <img src="assets/app_icon.png" alt="Four Dragons Inc. Go emblem — dual dragon heads circling a blue and red numeral four" class="hero-emblem">
+      <img src="assets/favicon-512.png" alt="Four Dragons Inc. Go emblem — dual dragon heads circling a blue and red numeral four" class="hero-emblem">
+      <p class="notice" data-i18n-key="notice"></p>
       <p class="eyebrow" data-i18n-key="heroEyebrow"></p>
       <h1 data-i18n-key="heroTitle"></h1>
       <p class="hero-sub" data-i18n-key="heroSub"></p>
       <p class="hero-founder" data-i18n-key="heroFounder"></p>
       <div class="hero-actions">
-        <a href="#creations" class="btn btn-primary" data-i18n-key="heroPrimary"></a>
-        <a href="#founder" class="btn btn-ghost" data-i18n-key="heroSecondary"></a>
+        <a href="#contact" class="btn btn-primary" data-i18n-key="heroPrimary"></a>
+        <a href="#creations" class="btn btn-ghost" data-i18n-key="heroSecondary"></a>
       </div>
     </div>
   </section>
@@ -118,33 +130,9 @@
     <h2 data-i18n-key="creationsTitle"></h2>
     <p class="section-lede" data-i18n-key="creationsLead"></p>
 
-    <ul class="product-list">
-      <li><span class="name">2D Video Games</span></li>
-      <li><span class="name">3D Video Games</span></li>
-      <li><span class="name">Cartoons</span></li>
-      <li><span class="name">Anime</span></li>
-      <li><span class="name">Educational Shows</span></li>
-      <li><span class="name">Art Shows</span></li>
-      <li><span class="name">Music Shows</span></li>
-      <li><span class="name">Dance Shows</span></li>
-      <li><span class="name">Theater &amp; Stage Plays</span></li>
-      <li><span class="name">Painting &amp; Drawing Shows</span></li>
-      <li><span class="name">Sculpture Shows</span></li>
-      <li><span class="name">Classical Music Shows</span></li>
-      <li><span class="name">Jazz Music Shows</span></li>
-      <li><span class="name">Folk Music Shows</span></li>
-      <li><span class="name">Orchestra &amp; Symphony Shows</span></li>
-      <li><span class="name">Choir &amp; Vocal Shows</span></li>
-      <li><span class="name">Music Education Shows</span></li>
-      <li><span class="name">Art History Shows</span></li>
-      <li><span class="name">Craft &amp; DIY Shows</span></li>
-      <li><span class="name">Science &amp; Nature Docs</span></li>
-      <li><span class="name">Family Game Shows</span></li>
-      <li><span class="name">Animated Shorts</span></li>
-      <li><span class="name">Language Learning Shows</span></li>
-    </ul>
-
-    <p class="section-lede" style="margin-top:2rem;"><strong>Audience:</strong> All creations are designed exclusively for minors — children through teenagers. Content is delivered through television and television-connected platforms only. The use of personal gadgets, mobile devices, or handheld screens by minors is not permitted for Four Dragons content. Every creation is crafted to be age-appropriate, safe, and enriching for young audiences.</p>
+    <div class="offer-grid" id="offerCards"></div>
+    <p class="section-lede" data-i18n-key="audience"></p>
+    <p class="privacy" data-i18n-key="safety"></p>
   </section>
 
   <!-- ===== CONTENT STANDARDS ===== -->
@@ -946,8 +934,30 @@
     </div>
   </section>
 
+  <!-- ===== ROADMAP ===== -->
+  <section class="section" id="roadmap">
+    <p class="vol" data-i18n-key="roadmapVol"></p>
+    <h2 data-i18n-key="roadmapTitle"></h2>
+    <ol class="roadmap">
+      <li data-i18n-key="road1"></li>
+      <li data-i18n-key="road2"></li>
+      <li data-i18n-key="road3"></li>
+      <li data-i18n-key="road4"></li>
+      <li data-i18n-key="road5"></li>
+    </ol>
+  </section>
+
+  <!-- ===== WORK WITH US ===== -->
+  <section class="section alt" id="contact">
+    <p class="vol" data-i18n-key="contactVol"></p>
+    <h2 data-i18n-key="contactTitle"></h2>
+    <p class="section-lede" data-i18n-key="contactLead"></p>
+    <div class="contact-actions" id="contactActions"></div>
+    <p class="privacy" data-i18n-key="privacy"></p>
+  </section>
+
   <footer class="site-footer">
-    <img src="assets/app_icon.png" alt="Four Dragons Inc. Go emblem" class="footer-icon">
+    <img src="assets/favicon-512.png" alt="Four Dragons Inc. Go emblem" class="footer-icon">
     <p data-i18n-key="footerText"></p>
     <p class="footer-sub" data-i18n-key="footerSub"></p>
     <p class="footer-copy">© <span id="year"></span> Four Dragons Inc. Go — All rights reserved.</p>
@@ -956,5 +966,6 @@
 </main>
 
 <script src="script.js"></script>
+<script src="update.js"></script>
 </body>
 </html>
